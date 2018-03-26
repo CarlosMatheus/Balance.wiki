@@ -12,3 +12,10 @@ It is important to note that any changes to the game engine would directly impac
 The game is what describes the game as it is. This means that changes in this part just define the behavior of Balance. As this behavior is not critic if the frame is being used
 by other game pull requests are going to be accepted in a short period of time.
 
+##Code Structure
+
+Balance is divided in two parts, Game and Game Engine. The last one has a reusable structure. The explanation of both strucutre is following:
+
+###Game
+
+![Game Structure Tree](https://ibb.co/eMHC9n)
