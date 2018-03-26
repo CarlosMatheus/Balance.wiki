@@ -19,3 +19,7 @@ Balance is divided in two parts, Game and Game Engine. The last one has a reusab
 ### Game
 
 ![Game Structure Tree](https://image.ibb.co/nwX127/game_structure.png)
+
+### Game Engine
+
+![Game Engine](https://image.ibb.co/cdjH9n/game_engine_structure.png)
