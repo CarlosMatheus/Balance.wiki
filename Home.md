@@ -14,7 +14,7 @@ by other game pull requests are going to be accepted in a short period of time.
 
 ## Code Structure
 
-Balance is divided in two parts, Game and Game Engine. The last one has a reusable structure. The explanation of both strucutre is following:
+Balance is divided in two parts, Game and Game Engine. The last one has a reusable structure. The explanation of both strucutre is following. For further explanation on each part of the code refer to the specific wiki page in the menu at the top right part of the page.
 
 ### Game
 
